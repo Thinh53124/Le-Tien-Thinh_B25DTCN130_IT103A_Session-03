@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://myserver.com" method="GET">
+        <label for="name">Họ và tên:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh:</label>
+        <input id="dateofbirth" type="datetime" name="dateofbirth">
+        <br>
+        <label for="gender">Giới tính:</label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <br>
+        <label for="telephone">Số điện thoại:</label>
+        <input id="telephone" type="tel" name="telephone" pattern="[0-9]*" required>
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" required>
+        <br>
+        <label for="address">Địa chỉ:</label>
+        <textarea id="address" row="10" cols="15"></textarea>
+        <br>
+        <label for="role">Vai trò trong nhóm:</label>
+        <select id="role" name="role">
+            <option value="member">Thành viên nhóm</option>
+            <option value="leader">Trưởng nhóm</option>
+        </select>
+        <br>
+        <label for="hobby">Sở thích:</label>
+        <input id="hobby" type="text" name="hobby">
+        <br>
+        <label for="skill">Kỹ năng:</label>
+        <textarea id="skill" row="5" cols="10"></textarea>
+        <br>
+        <label for="freetime">Thời gian rảnh:</label>
+        <label><input type="checkbox" name="freetime" value="morning">Sáng</label>
+        <label><input type="checkbox" name="freetime" value="afternoon">Chiều</label>
+        <label><input type="checkbox" name="freetime" value="evening">Tối</label>
+        <br>
+        <label for="reason">Lý do tham gia nhóm:</label>
+        <textarea id="reason" row="10" cols="15"></textarea>
+        <br>
+        <label for="favoritecolor">Màu yêu thích:</label>
+        <input id="favoritecolor" type="color" name="favoritecolor">
+        <br>
+        <label for="answer">Đăng ký nhận bản tin</label>
+        <label><input type="checkbox" name="answer" value="Yes">Có</label>
+        <br>
+        <label for="typeannoucement">Nhận thông báo qua:</label>
+        <label><input type="radio" name="typeannoucement" value="Email">Email</label>
+        <label><input type="radio" name="typeannoucement" value="SMS">SMS</label>
+        <br>
+        <button type="submit">Đăng ký thành viên</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="http://myserver.com" method="GET">
+        <label for="name">Họ và tên:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh:</label>
+        <input id="dateofbirth" type="date" name="dateofbirth">
+        <br>
+        <label for="gender">Giới tính:</label>
+        <label><input type="radio" name="gender" value="male">Name</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <br>
+        <label for="humanid">Số căn cước công dân:</label>
+        <input id="humanid" type="number" name="humanid" maxlength="12" pattern="[0-9]*" required>
+        <br>
+        <label for="availabledate">Ngày cấp:</label>
+        <input id="availabledate" type="date" name="availabledate">
+        <br>
+        <label for="placeofissue">Nơi cấp</label>
+        <input id="placeofissue" type="text" name="placeofissue">
+        <br>
+        <label for="telephone">số điện thoại:</label>
+        <input id="telephone" type="tel" name="telephone" pattern="[0-9]{11}" required>
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" required>
+        <br>
+        <label for="address">Địa chỉ thường trú:</label>
+        <textarea id="address" row="10" cols="15"></textarea>
+        <br>
+        <label for="typehumanid">Loại căn cước công dân:</label>
+        <label><input type="radio" name="typehumanid" value="newtype">căn cước công dân mới</label>
+        <label><input type="radio" name="typehumanid" value="oldtype">căn cước công dân cũ</label>
+        <br>
+        <label for="race">Dân tộc:</label>
+        <input id="race" type="text" name="race">
+        <br>
+        <label for="regilion">Tôn giáo:</label>
+        <input id="regilion" type="text" name="regilion">
+        <br>
+        <label for="country">Quốc tịch:</label>
+        <input id="country" type="text" value="Việt Nam" readonly>
+        <br>
+        <label for="Parentname">Họ tên cha/mẹ:</label>
+        <input id="Parentname" type="text" name="Parentname">
+        <br>
+        <label for="Parenthumanid">số CMND/CCCD của cha/mẹ:</label>
+        <input id="Parenthumanid" type="number" name="Parenthumanid" pattern="[0-9]*">
+        <br>
+        <label for="city">Tỉnh/Thành phố:</label>
+        <select id="city" name="city">
+            <option value="HaNoi">Hà Nội</option>
+            <option value="TPHCM">Thành phố Hồ Chí Minh</option>
+            <option value="Dalat">Thành phố Đà Lạt</option>
+            <option value="Haiphong">Thành phố Hải Phòng</option>
+            <option value="DaNang">Thành phố Đà Năng</option>
+        </select>
+        <br>
+        <button type="submit">Gửi thông tin</button>
+    </form>
+</body>
+
+</html>

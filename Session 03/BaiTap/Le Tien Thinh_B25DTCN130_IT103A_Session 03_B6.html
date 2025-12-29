@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="http://myserver.com" method="GET">
+        <label for="name">Họ và tên:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh:</label>
+        <input id="dateofbirth" type="datetime" name="dateofbirth">
+        <br>
+        <label for="gender">Giới tính:</label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <br>
+        <label for="telephone">Số điện thoại:</label>
+        <input id="telephone" type="tel" name="telephone" pattern="[0-9]*">
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" required>
+        <br>
+        <label for="companyname">Tên công ty:</label>
+        <input id="companyname" type="text" name="companyname">
+        <br>
+        <label for="roleincompany">Vai trò trong công ty:</label>
+        <select id="roleincompany" name="roleincompany">
+            <option value="CEO">Giám đốc điều hành(CEO)</option>
+            <option value="BOSS">Giám đốc</option>
+            <option value="leader">Trưởng phòng/Quản lý</option>
+        </select>
+        <br>
+        <label for="sizeofcompany">Quy mô doanh nghiệp:</label>
+        <select id="sizeofcompany" name="sizeofcompany">
+            <option value="smallcompany">Doanh nghiệp nhỏ</option>
+            <option value="bigcompany">Doanh nghiệp lớn</option>
+        </select>
+        <br>
+        <label for="jobcompany">Ngành nghề công ty:</label>
+        <input id="jobcompany" type="text" name="jobcompany">
+        <br>
+        <label for="reason">Lý do tham gia câu lạc bộ:</label>
+        <textarea id="reason" row="10" cols="15"></textarea>
+        <br>
+        <label for="experientleader">Kinh nghiệm lãnh đạo</label>
+        <textarea id="experientleader" row="10" cols="15"></textarea>
+        <br>
+        <label for="goalwhenjoinclub">Mục tiêu khi tham gia câu lạc bộ:</label>
+        <textarea id="goalwhenjoinclub" row="10" cols="15"></textarea>
+        <br>
+        <label for="eventwanttojoin">Chương trình sự kiện mong muốn tham gia:</label>
+        <label><input type="checkbox" name="eventwanttojoin" value="networking">Networking</label>
+        <label><input type="checkbox" name="eventwanttojoin" value="Workshops">Workshops</label>
+        <label><input type="checkbox" name="eventwanttojoin" value="sportday">Hội thao</label>
+        <br>
+        <label for="Registertoannouncement">Đăng ký nhận bản tin:</label>
+        <label><input type="checkbox" name="Registertoannouncement" value="Yes">Có</label>
+        <br>
+        <button type="submit">Đăng ký hội viên</button>
+    </form>
+</body>
+
+</html>

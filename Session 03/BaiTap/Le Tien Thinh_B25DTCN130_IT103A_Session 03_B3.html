@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 3</title>
+  </head>
+  <body>
+    <form>
+      <label for="name">Họ và tên:</label>
+      <input id="name" type="text" name="name" />
+      <br /><br />
+
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" required />
+      <br /><br />
+
+      <label for="birthday">Ngày sinh</label>
+      <input id="birthday" type="datetime-local" name="birthday" />
+      <br /><br />
+
+      <label for="gender">Giới tính:</label>
+      <label><input type="radio" name="gender" value="male" />Nam</label>
+      <label><input type="radio" name="gender" value="female" />Nữ</label>
+      <br />
+
+      <label for="telephone">Số điện thoại:</label>
+      <input
+        id="telephone"
+        type="tel"
+        name="telephone"
+        pattern="[0-9]{11}"
+        required
+      />
+      <br />
+
+      <label for="major">chuyên ngành:</label>
+      <input id="major" type="text" name="major" />
+      <br />
+
+      <label for="schoolyear">Năm nhập học:</label>
+      <input
+        id="schoolyear"
+        type="number"
+        name="schoolyear"
+        class="small-input"
+      />
+      <br />
+
+      <label for="GPA">Điểm GPA</label>
+      <input
+        id="GPA"
+        type="number"
+        name="GPA"
+        class="small-input"
+        step="0.01"
+      />
+      <br />
+
+      <label for="address">Địa chỉ</label>
+      <textarea id="address" rows="4" cols="30"></textarea>
+      <br />
+
+      <label for="class">lớp học</label>
+      <select id="class" name="class">
+        <option value="class1">lớp 1</option>
+        <option value="class2">lớp 2</option>
+        <option value="class3">lớp 3</option>
+        <option value="class4">lớp 4</option>
+        <option value="class5">lớp 5</option>
+        <option value="class6">lớp 6</option>
+        <option value="class7">lớp 7</option>
+      </select>
+      <br />
+      <label for="dayregister">Ngày đăng ký học:</label>
+      <input id="dayregister" type="datetime-local" name="dayregister" />
+      <br />
+
+      <button type="submit">Gửi thông tin</button>
+    </form>
+  </body>
+</html>
